@@ -1,0 +1,71 @@
+{
+  "schemaVersion": 1,
+  "name": "untitled-multi-room",
+  "kind": "multi_room",
+  "assetVersion": "7.1.0.95",
+  "updatedAt": "2026-11-28T07:41:49.549548+00:00",
+  "bundleCount": 4,
+  "fileCount": 4,
+  "totalBytes": 153972,
+  "files": [
+    {
+      "path": "room1/panel.png",
+      "bundleName": "multi_room/room1",
+      "sha256": "cda4ca36d9dab5b1401e4adb25d6bb261d49e469ac02f083becf097e703793a3",
+      "size": 37258,
+      "width": 776,
+      "height": 296
+    },
+    {
+      "path": "room2/panel.png",
+      "bundleName": "multi_room/room2",
+      "sha256": "f664d8d0ed1d5596676a1d4515c17a083512b1a9b6238dc8b17f3ca7ac9fe891",
+      "size": 39728,
+      "width": 776,
+      "height": 296
+    },
+    {
+      "path": "room3/panel.png",
+      "bundleName": "multi_room/room3",
+      "sha256": "cda4ca36d9dab5b1401e4adb25d6bb261d49e469ac02f083becf097e703793a3",
+      "size": 37258,
+      "width": 776,
+      "height": 296
+    },
+    {
+      "path": "room4/panel.png",
+      "bundleName": "multi_room/room4",
+      "sha256": "f664d8d0ed1d5596676a1d4515c17a083512b1a9b6238dc8b17f3ca7ac9fe891",
+      "size": 39728,
+      "width": 776,
+      "height": 296
+    }
+  ],
+  "bundles": [
+    {
+      "path": "bundles/multi_room/room1",
+      "bundleName": "multi_room/room1",
+      "sha256": "cbd208795c02af1939dcdbc9edc126c56ff99a3ed90607a8160146f67f34c1bb",
+      "size": 19988
+    },
+    {
+      "path": "bundles/multi_room/room2",
+      "bundleName": "multi_room/room2",
+      "sha256": "8f685aaea33689b2ff70171766d33906d9fbb1d5cf6acc42783021c382f6f805",
+      "size": 19345
+    },
+    {
+      "path": "bundles/multi_room/room3",
+      "bundleName": "multi_room/room3",
+      "sha256": "aa9e5fd30d2743a8004e58679d5ed0e3d6706c3ce13986e4ccf4451fc88b32b7",
+      "size": 19988
+    },
+    {
+      "path": "bundles/multi_room/room4",
+      "bundleName": "multi_room/room4",
+      "sha256": "bebe4957db26ce0a90bac7573e727f1c0db5f07a78a188ca340d39b926ddf85b",
+      "size": 19344
+    }
+  ],
+  "bundleBytes": 78665
+}
